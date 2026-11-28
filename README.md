@@ -1,5 +1,9 @@
 # dqcheck — 数据对账与一致性校验 CLI 工具
 
+[![CI](https://github.com/liuli12354/dqcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/liuli12354/dqcheck/actions/workflows/ci.yml)
+[![Python](https://img.shields.io/badge/python-3.10%20%7C%203.12-blue)](https://github.com/liuli12354/dqcheck)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 对"预期数据 / 实际数据"两份数据做结构比对与逐行一致性校验的命令行工具，输出 HTML 差异报告，可直接嵌入流水线做数据断言。
 
 典型场景：测试中的预期/实际一致性校验、新旧版本报表对账、台账与业务数据核对。
