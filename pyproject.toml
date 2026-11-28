@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dqcheck"
+version = "0.1.0"
+description = "数据对账与一致性校验 CLI 工具：主键对齐、类型归一化、数值容差、HTML 差异报告"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pandas>=1.5"]
+
+[project.scripts]
+dqcheck = "dqcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

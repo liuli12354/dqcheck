@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+.mimosa/
+sample_report*.html
+dqcheck_report.html
+report.html
